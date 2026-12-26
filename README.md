@@ -37,11 +37,7 @@ IRM (FLAIR, T1, T1ce, T2) → U-Net 2D → masque tumoral → paramètres (forme
 │   ├── 03a_survie_regression_masques_experts.ipynb
 │   ├── 03b_survie_classification_masques_experts.ipynb
 │   └── 03c_survie_masques_predits_unet.ipynb
-├── docs/
-│   ├── rapport_projet_brats2019.md
-│   ├── compte_rendu_1_exploration.pdf
-│   └── compte_rendu_3_survie.pdf
-└── figures/            (captures utilisées dans la présentation)
+
 ```
 
 ## Les notebooks
