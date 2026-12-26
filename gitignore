@@ -1,0 +1,18 @@
+# Données et poids (trop volumineux)
+*.nii
+*.nii.gz
+*.pt
+*.pth
+*.npz
+MICCAI_BraTS_2019_Data_Training/
+cache*/
+work/
+masques_predits/
+cache_patients/
+
+# Python et Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+.DS_Store
