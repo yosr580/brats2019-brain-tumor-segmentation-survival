@@ -30,13 +30,12 @@ IRM (FLAIR, T1, T1ce, T2) → U-Net 2D → masque tumoral → paramètres (forme
 .
 ├── README.md
 ├── requirements.txt
-├── notebooks/
-│   ├── 01_eda_brats2019.ipynb
-│   ├── 02a_segmentation_unet_local_cpu.ipynb
-│   ├── 02b_segmentation_unet_kaggle_gpu.ipynb
-│   ├── 03a_survie_regression_masques_experts.ipynb
-│   ├── 03b_survie_classification_masques_experts.ipynb
-│   └── 03c_survie_masques_predits_unet.ipynb
+├── 01_eda_brats2019.ipynb
+├── 02a_segmentation_unet_local_cpu.ipynb
+├── 02b_segmentation_unet_kaggle_gpu.ipynb
+├── 03a_survie_regression_masques_experts.ipynb
+├── 03b_survie_classification_masques_experts.ipynb
+└── 03c_survie_masques_predits_unet.ipynb
 
 ```
 
